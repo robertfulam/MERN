@@ -1,0 +1,56 @@
+.weather {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background: url("weather.jpg") center/cover no-repeat;
+    width: 100vw;
+    height: 100vh;
+}
+
+.wcard {
+    width: 40%;
+    /* border: 1px solid rgba(173, 180, 173, 0.76); */
+    /* background: rgba(97, 97, 194, 0.212); */
+    /* background: transparent; */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0.01em 0.01em 5px black;
+}
+
+.wform input {
+    border: 0.01em solid white;
+    padding: 10px;
+    font-size: 20px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background: transparent;
+}
+
+.wform button {
+    border: 0.01em solid white;
+    padding: 10px;
+    font-size: 20px;
+    border-bottom-right-radius: 10px;
+    transition: background-color 5s ease-in;
+    /* background: linear-gradient(to bottom, rgb(100, 122, 194), grey, rgb(221, 212, 212)); */
+    background: radial-gradient(closest-side, rgba(115, 133, 189, 0.5), rgb(221, 212, 212));
+} 
+.wform button:hover {
+    border: 1px sold rgb(82, 62, 62);
+    /* background: rgba(255, 255, 255, 0.671); */
+    background: linear-gradient(to bottom, rgb(100, 122, 194), rgb(221, 212, 212));
+    cursor: pointer;
+}
+
+.wcard h3 {
+    font-size: 30px;
+    color: rgb(48, 4, 4);
+}
+
+.wcard p {
+    font-size: 30px;
+    color: rgb(94, 40, 40);
+}
