@@ -7,11 +7,13 @@ import '../components/Navbar.css'
 const Navbar = () => {
   return (
     <div className='nav'>
-    <h1>MERN JOURNEY </h1>
+    <div className='logo'><h1>MERN JOURNEY </h1></div>
+    <div className='links'>
     <ul>
         <Link to="/Weather">Weather</Link>
         <Link to="/TodoWarraper">Tasks</Link>
     </ul>
+    </div>
     </div>
   )
 }

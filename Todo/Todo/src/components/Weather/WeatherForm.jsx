@@ -1,14 +1,25 @@
-import React from 'react'
+import React, { useState } from 'react'
 
-const WeatherForm = () => {
+
+function WeatherForm({ searchWeather }) {
+  const [city, setCity] = useState("");
+
+  function handleSubmit(e){
+    e.preventDefault();
+    // if(!city.trim()) return;
+    searchWeather(city);
+    // setCity("");
+  };
 
   return (
     <div className='wform'>
       
-        <form>
+        <form onSubmit={handleSubmit}>
             <input 
-            placeholder='Search the city...'
-            type='text'
+              placeholder='Search the city...'
+              type='text'
+              value={ city }
+              onChange={(e) => setCity(e.target.value)}
             />
 
             <button type='submit'>Get Weather</button>
